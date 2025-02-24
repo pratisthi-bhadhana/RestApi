@@ -1,0 +1,28 @@
+package RAPI.Restapi;
+
+import static io.restassured.RestAssured.given;
+
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+import io.restassured.http.ContentType;
+import io.restassured.response.Response;
+
+public class Parcing1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Response referenceResponse=
+				given()
+				.contentType(ContentType.JSON)
+				.when()
+				.get("http://localhost:3000/APIBatchFolks");
+						System.out.println("Status code is ");
+						System.out.println(referenceResponse.statusCode());
+
+						JSONArray js =new JSONArray(referenceResponse.asString());
+						JSONObject j = js.getJSONObject(0);
+						System.out.println(j.get("id"));
+	}
+
+}

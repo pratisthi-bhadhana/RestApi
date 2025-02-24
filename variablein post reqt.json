@@ -1,0 +1,9 @@
+{
+  "APIBatchFolks": [
+    {
+      "id": "{{id}}",
+      "firstname": "{{firstname}}",
+      "lastname": "{{lastname}}",
+      "destination": "Plant head",
+      "Location": "Pune"
+    }

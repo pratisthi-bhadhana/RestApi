@@ -1,0 +1,46 @@
+{
+  "APIBatchFolks": [
+    {
+      "id": "dev",
+      "firstname": "dev",
+      "lastname": "ddev",
+      "destination": "Plant head",
+      "Location": "Pune"
+    },
+    {
+      "id": "PRAT",
+      "Designation": "QA",
+      "firstname": "Prat",
+      "lastname": "Bhadhana"
+    },
+    {
+      "id": "DEV9",
+      "firstname": "engineer",
+      "address": {
+        "City": "Saharanpur",
+        "landmark": "Railway station",
+        "sector": "09"
+      }
+    },
+    {
+      "id": "PRAT",
+      "Designation": "QA",
+      "firstname": "Prat",
+      "Address": [
+        {
+          "sec": "09",
+          "Landmark": "Railway station",
+          "type": "detail 1"
+        },
+        {
+          "pincode": "12345",
+          "stop": "saharanpur",
+          "type": "detail 2"
+        }
+      ],
+      "lastname": "Bhadhana"
+    }
+  ],
+  "CypressBatchFolks": [],
+  "DevOpsFolks": []
+}
