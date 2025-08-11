@@ -17,22 +17,26 @@ public class PostMethodReader {
 	public static void main(String[] args) throws FileNotFoundException {
 		// TODO Auto-generated method stub
 
-		File f = new File("../Restapi/testtinng.json");
-FileReader  fr = new FileReader(f);
-JSONTokener js = new JSONTokener(fr);
-JSONObject j = new JSONObject(js);
+File f = new File("../Restapi/testtinng.json");
+FileReader fr = new FileReader(f);
+JSONTokener jt = new JSONTokener(fr);
+JSONObject  j = new JSONObject(jt);
 
-Response res=
+Response referenceresponse=
+
 given()
 .contentType(ContentType.JSON)
 .body(j.toString())
 .when()
 .post("http://localhost:3000/APIBatchFolks");
 
-System.out.println("Response code is");
-System.out.println(res.statusCode());
-System.out.println("Response data is");
-System.out.println(res.asString());
+System.out.println("system code is ");
+System.out.println();
+System.out.println("system response is");
+System.out.println(referenceresponse.asString());
+
+
+
 
 
 

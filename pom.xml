@@ -51,5 +51,10 @@
     <version>5.5.0</version>
     <scope>test</scope>
 </dependency>
+  	<dependency>
+  		<groupId>Demo_test</groupId>
+  		<artifactId>Demo_test1</artifactId>
+  		<version>0.0.1-SNAPSHOT</version>
+  	</dependency>
   </dependencies>
 </project>

@@ -1,0 +1,7 @@
+2025-03-25 06:56:25,459 [DEBUG] org.apache.http.impl.conn.BasicClientConnectionManager  - Get connection for route {}->http://localhost:3000
+2025-03-25 06:56:25,473 [DEBUG] org.apache.http.impl.conn.DefaultClientConnectionOperator  - Connecting to localhost:3000
+2025-03-25 06:56:25,476 [DEBUG] org.apache.http.impl.conn.DefaultClientConnectionOperator  - Connect to localhost:3000 timed out. Connection will be retried using another IP address
+2025-03-25 06:56:25,476 [DEBUG] org.apache.http.impl.conn.DefaultClientConnectionOperator  - Connecting to localhost:3000
+2025-03-25 06:56:25,476 [DEBUG] org.apache.http.impl.conn.DefaultClientConnection  - Connection org.apache.http.impl.conn.DefaultClientConnection@4d6f623d closed
+2025-03-25 06:56:25,476 [DEBUG] org.apache.http.impl.conn.DefaultClientConnection  - Connection org.apache.http.impl.conn.DefaultClientConnection@4d6f623d shut down
+2025-03-25 06:56:25,477 [DEBUG] org.apache.http.impl.conn.BasicClientConnectionManager  - Releasing connection org.apache.http.impl.conn.ManagedClientConnectionImpl@aa21042
